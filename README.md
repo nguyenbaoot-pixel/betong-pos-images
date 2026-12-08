@@ -1,0 +1,1 @@
+# BETONG POS images
